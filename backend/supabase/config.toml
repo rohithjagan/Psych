@@ -1,0 +1,10 @@
+# Supabase CLI Configuration file
+# Reference: https://supabase.com/docs/guides/cli/config
+
+project_id = "zrjbffccmnlbeirsqdzm"
+
+[functions.todos]
+verify_jwt = false
+
+[functions.todos-user]
+verify_jwt = true
